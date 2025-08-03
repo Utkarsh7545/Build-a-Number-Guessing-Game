@@ -34,7 +34,7 @@ do
   read GUESS
   GUESS_COUNT=$(( GUESS_COUNT + 1 ))
   
-  # Check if input is an integer
+  # Check if input is a positive integer
   if [[ ! $GUESS =~ ^[0-9]+$ ]]
   then
     echo "That is not an integer, guess again:"
